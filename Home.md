@@ -6,4 +6,4 @@ Welcome to the one-case-of-agile-web-development wiki!
 
 [[how-to-use-git]]
 
-[[coding-policy]]
+[[coding-rule]]
