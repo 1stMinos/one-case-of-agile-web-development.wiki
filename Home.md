@@ -2,4 +2,5 @@ Welcome to the one-case-of-agile-web-development wiki!
 
 # アジャイル型のWeb開発に携わる
 
-[[チケットの捌き方]]
+[[task-and-tickets]]
+[[how-to-use-git]]
